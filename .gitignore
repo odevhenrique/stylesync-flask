@@ -1,0 +1,33 @@
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# Variáveis de ambiente (nunca commitar o .env real)
+.env
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Cache de testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribuição / empacotamento
+dist/
+build/
+*.egg-info/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
